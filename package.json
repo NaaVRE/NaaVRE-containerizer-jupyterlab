@@ -101,7 +101,7 @@
         "stylelint-config-standard": "^41.1.0",
         "stylelint-csstree-validator": "^4.0.0",
         "stylelint-prettier": "^5.1.0",
-        "typescript": "~5.8.3",
+        "typescript": "~7.0.2",
         "yjs": "^13.5.0"
     },
     "sideEffects": [
